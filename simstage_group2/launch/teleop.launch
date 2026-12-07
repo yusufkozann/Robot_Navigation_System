@@ -1,0 +1,8 @@
+<launch>
+  <arg name="world_name" default="blueprint" />
+
+  <node pkg="stage_ros" type="stageros" name="stage_ros"
+        args="$(find simstage_group2)/worlds/$(arg world_name).world" output="screen" />
+
+  <node pkg="teleop_twist_keyboard" type="teleop_twist_keyboard.py" name="teleop" output="screen" />
+</launch>

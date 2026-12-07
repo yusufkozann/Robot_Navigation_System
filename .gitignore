@@ -1,0 +1,24 @@
+# ROS catkin workspace artifacts
+build/
+devel/
+install/
+logs/
+.catkin_workspace
+
+# Archives (keep unpacked source files in Git)
+*.zip
+*.tar.gz
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
